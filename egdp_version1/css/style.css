@@ -1,0 +1,1647 @@
+/*******************************/
+/********* General CSS *********/
+/*******************************/
+@charset "utf-8";
+/* CSS Document */
+*{
+    box-sizing:border-box;
+}
+
+@font-face {
+    font-family: body-font;
+    src: url(fonts/FiraSans-Book.otf);
+}
+
+@font-face {
+    font-family: title-font;
+    src: url(fonts/FiraSans-SemiBold.otf);
+}
+
+body {
+	margin:0px;
+	padding:0px;
+	font-family:body-font;
+}
+p, h1, h2, h3, h4, h5, h6, ul, li{
+	margin:0px;
+	padding:0px;
+}
+@media all and (max-width:900px){
+	p{
+		font-size:15px;
+	}
+}
+@media all and (max-width:600px){
+	
+	p{
+		font-size:12px;
+	}
+}
+a{
+	text-decoration: none;
+	color: inherit;
+}
+
+.success-div, #not-success-div, #warning-div{
+	width:300px;
+	height:50px;
+	padding-top:10px;
+	background:rgba(0,202,101,1);
+	position:fixed;
+	right:0px;
+	top:100px;
+	z-index:920;
+	font-size:16px;
+	color:#FFF;
+	cursor:pointer;
+	display:none;
+    font-family: title-font;
+	border-radius:10px;
+}
+
+.success-div div, #not-success-div div, #warning-div div{
+	text-align:center;
+	width:60px;
+	height:50px;
+	background:#ecf0f1;
+	color:rgba(0,202,101,.7);
+	font-size:40px;
+	float:left;
+	padding-top:10px;
+	margin-right:5px;
+	margin-top:-10px;
+}
+
+.success-div span, #not-success-div span, #warning-div span{
+	font-size:13px;
+}
+#not-success-div{
+	font-size:14px;
+	background: rgba(255,0,0,1);
+}
+#not-success-div div{
+	color:rgba(255,0,0,1);
+}
+#not-success-div span{
+	font-size:11px;
+}
+#warning-div{
+	background: rgba(255,0,0,1);
+}
+#warning-div div{
+	color:rgba(255,0,0,1);
+}
+
+body #back2Top {
+    position: fixed;
+    width: 40px;
+    line-height: 40px;
+    overflow: hidden;
+    cursor: pointer;
+    z-index:101;
+    -moz-transform: rotate(270deg);
+    -webkit-transform: rotate(270deg);
+    -o-transform: rotate(270deg);
+    -ms-transform: rotate(270deg);
+    transform: rotate(270deg);
+    bottom: 100px;
+    right: 2%;
+    background-color: #007FC4;
+    color: #fff;
+    text-align: center;
+	border-radius:5px;
+    font-size: 20px;
+    text-decoration: none;
+	-moz-transition:all 0.2s ease-in 0.2s;
+transition:all 0.2s ease-in 0.2s;
+-webkit-transition:all 0.2s ease-in 0.2s;
+-ms-transition:all 0.2s ease-in 0.2s;
+-o-transition:all 0.2s ease-in 0.2s;
+}
+body #back2Top:hover {
+    background-color: #DDF;
+    color: #000;
+}
+
+/*******************************/
+/******* header-div CSS *******/
+/*******************************/
+
+.header-div{
+	width:100%;
+	position:fixed;
+	z-index:2000;
+	height: auto;
+	background:rgb(84,47,80,.1);
+}	
+
+/*******************************/
+/***** header-div-top CSS ******/
+/*******************************/
+
+.header-div .header-top-div{
+	background:#013E8B;
+	width:100%;
+	height:30px;
+	color:#EAC870;
+}	
+
+.bgColor{
+	transition:all 1s;
+    background-color:rgba(240,240,240, .9);
+
+}
+
+.header-div .header-top-div .top-div-in{
+	width:90%;
+	height:30px;
+	margin:auto;
+	border-right:#fff 1px solid;
+	border-left: #fff 1px solid;
+	text-align: center;
+}
+
+.header-div .header-top-div .top-div-in .header_text-div{
+	font-size:14px;
+	float:left;
+	padding-left:10px;
+	padding-right:10px;
+	line-height:30px;
+	border-right:#fff 1px solid;
+}
+
+.header-div .header-top-div .top-div-in .icon-div{
+	font-size:18px;
+	float:right;
+	padding-left:10px;
+	padding-right:10px;
+	height:30px;
+	padding-top:6px;
+	border-left:#fff 1px solid;
+	cursor:pointer;
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+}
+
+.header-div .header-top-div .top-div-in .icon-div:hover{
+	background:#ffffff;
+	color:#013E8B;
+}
+@media all and (max-width:650px){
+	
+.header-div .header-top-div .top-div-in .icon-div{
+display:none;
+}
+
+.header-div .header-top-div .top-div-in{
+
+	border-left:none;
+	border-right:none;
+}
+
+.header-div .header-top-div .top-div-in .header_text-div{
+	font-size:14px;
+	float:none;
+display:inline-block;
+vertical-align: top;
+}
+.header-div .header-top-div .top-div-in .header_mobile_div{
+	border-left: #fff 1px solid;
+
+}
+}
+@media all and (max-width:450px){
+	
+.header-div .header-top-div .top-div-in .dspl_none_header_txt_div{
+	display:none;
+}
+} 
+/*******************************/
+/*** header-div-bottom CSS ****/
+/*******************************/
+
+
+.header-div .header-bottom-div{
+	height:80px;
+	width:90%;
+	margin: auto;
+}
+
+
+.header-div .header-bottom-div .logo-div{
+	float: left;
+	font-size: 50px;
+	line-height: 80px;
+	font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+	font-weight: 900;
+	color: #fff;
+	width:100px;
+	height:100px;
+}
+.header-div .header-bottom-div .logo-div img{
+	width:100%;
+	object-fit:contain;
+	height:100%;
+}
+
+.header-div .header-bottom-div ul  {
+	float:right;
+	margin: 0px;
+	padding: 0px;
+	height: 50px;
+	line-height: 50px;
+	
+}
+
+
+.header-div .header-bottom-div ul li{
+	float:right;
+	border-radius: 5px;
+	padding: 0px 10px 0px 10px;
+	list-style: none;
+	color: #003593;
+	margin: 15px 5px 0px 0px;
+	
+	-moz-transition:all 0.2s ease-in 0.2s;
+transition:all 0.2s ease-in 0.2s;
+-webkit-transition:all 0.2s ease-in 0.2s;
+-ms-transition:all 0.2s ease-in 0.2s;
+-o-transition:all 0.2s ease-in 0.2s;
+}
+
+.header-div .header-bottom-div ul li:hover, .header-div .header-bottom-div ul .active-div{
+	/*background:rgba(1, 56, 146, .4);*/
+}
+
+
+/*******************************/
+/******* mobile-view button CSS *******/
+/*******************************/
+
+.mobile_overlay-div {
+	position:fixed;
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0, .5);
+	z-index:2500;
+	margin-left:-100%;
+}
+
+.mobile_sidemenu-div{
+	position:fixed;
+	width:250px;
+	height:100%;
+	background:rgba(255,255,255, .9);
+	z-index:3000;
+	margin-left:-250px;
+}
+
+
+.mobile_sidemenu-div ul {
+	padding:0px;
+	margin:0px;
+	padding-top:40px;
+}
+
+
+
+.mobile_sidemenu-div ul li {
+	list-style:none;
+	height:40px;
+	line-height:40px;
+	padding-left:10px;
+	padding-right:10px;
+	font-size:15px;
+	color:#2A166F;	
+	border-bottom: 1px solid #BBBBBB; 
+	cursor:pointer;
+}
+
+
+.mobile_sidemenu-div ul li:hover{
+	color:#eee;
+	background:#0092DF;	
+}
+
+
+.active{
+	background:#0092DF;
+	color:#eee;
+	cursor:pointer;
+}
+.header-div .header-bottom-div .mobile_click{
+	display:none;
+	padding:10px 30px;  
+	font-size:25px;
+}
+
+@media all and (max-width:650px){
+	.header-div .header-bottom-div ul #dsk_click{
+		display:none;
+	}
+	
+	.header-div .header-bottom-div .mobile_click{
+		display:block;
+	}
+	
+}
+
+
+
+/*******************************/
+/*******slide-div CSS *********/
+/*******************************/
+
+.slide-div{
+	width:100%;
+	font-family:title-font;
+	display:flex;
+	flex-direction:row;	
+	padding-top:130px;
+}
+.slide-div .div-in{
+	flex:1;
+	height:100%;
+	margin:auto;
+	width:50%;
+}
+
+
+.slide-div .div-in .index_header_txt_div{
+width:100%;
+min-height:150px;
+
+}
+
+.slide-div .div-in .index_header_txt_div h1{
+	font-size:60px;
+	color:#003E95;
+	padding:0px 10%;
+}
+
+
+.slide-div .div-in .index_body_txt_div{
+	width:100%;
+	min-height:50px;
+	}
+
+.slide-div .div-in .index_body_txt_div p{
+	font-size:18px;
+	color:#C9810C;
+	
+	padding:0px 10%;
+}
+.slide_btn_div{
+	padding:0px 10%;
+}
+
+.slide-div .div-in .slide_btn{
+	font-size:18px;
+	padding: 15px 25px 15px 25px;
+	color:#fff;	
+	background:#0092E7;
+	border:none;
+	border:#C79C33 1px solid;
+	border-radius:5px;
+	cursor:pointer;
+	margin-right:10px;
+	-moz-transition:all 0.2s ease-in 0.2s;
+transition:all 0.2s ease-in 0.2s;
+-webkit-transition:all 0.2s ease-in 0.2s;
+-ms-transition:all 0.2s ease-in 0.2s;
+-o-transition:all 0.2s ease-in 0.2s;
+}
+
+
+.slide-div .div-in .slide_btn:hover{
+	color:#343148;	
+	background:#ffffff;
+}
+
+
+.slide-div .div-in  #hero {
+	width:100%;
+	height:490px;
+}
+
+@media all and (max-width:920px){
+	
+.slide-div .div-in .index_header_txt_div{
+	height:100px;
+	}
+	
+	.slide-div .div-in .index_header_txt_div{
+		min-height:70px;
+	}
+	.slide-div .div-in .index_header_txt_div h1{
+		font-size:40px;
+	}
+
+	.slide-div .div-in .index_body_txt_div p{
+		font-size:15px;
+	}
+	.slide-div .div-in .slide_btn{
+		font-size:15px;
+		padding: 10px 20px 10px 20px;
+		}
+	
+	
+	.slide-div .div-in  #hero {
+		height:350px;
+	}
+	
+
+}
+@media all and (max-width:670px){
+	.slide-div{
+		flex-direction:column;	
+	}
+	.slide-div .div-in{
+		width:90%;	
+		height:100px;
+		margin-top:50px;
+	}
+	.slide-div .div-in .index_header_txt_div h1{
+		
+	padding:0px 0%;
+	}
+
+	.slide-div .div-in .index_body_txt_div p{
+		
+	padding:0px 0%;
+	}
+	
+.slide_btn_div{
+	padding:0px 0%;
+	
+}
+
+}
+/*******************************/
+/*******fixed-div CSS (welcome to yooga) *********/
+/*******************************/
+body .gallery_div{
+	margin:0px;
+	padding-top:150px;
+	padding-bottom:50px;
+}
+.fixed-div{
+	width:100%;
+	min-height:400px;
+	margin-top:50px;
+}
+
+.fixed-div .fixed-div-container{
+	width:90%;
+	height:100%;
+	margin:auto;
+	text-align: center;
+}
+
+.fixed-div   .learn_about_us_div{
+	width:90%;
+	height:100%;
+	margin:auto;
+	display:flex;
+	flex-direction:row;
+}
+
+.fixed-div  .learnaboutus_div_content{
+	width:300px;
+	min-height:300px;
+flex:1;
+}
+
+
+.fixed-div  #about{
+	width:86%;
+	height:88%;
+	margin:20px 5px;
+	border-radius:5px;
+}
+
+
+
+
+.fixed-div  .fixed-div-container-header{
+	width:100%;
+	margin:auto;
+	text-align: center;
+}
+
+.fixed-div  .fixed-div-container-header hr{
+	width:7%;
+	height:3px;
+	display:inline-block;
+	vertical-align:top;
+	border:none;
+	margin-top:15px;
+	background-color: #EAC870;
+}
+
+
+
+.fixed-div   .fixed-div-container-header p{
+	margin:auto;
+	display:inline-block;
+	vertical-align:top;
+	color:#003E95;
+}
+
+
+
+.fixed-div  .fixed-div-container-header .header-text h2 {
+	font-size:40px;
+	font-weight:bolder;
+	color:  #C9810C;	
+}
+
+
+.fixed-div     p{
+	color: #003E95;	
+	line-height:30px;
+}
+
+
+
+.fixed-div   .fxd_btn{
+	font-size:18px;
+	padding: 15px 25px 15px 25px;
+	color:#fff;	
+	background:#0092E7;
+	border:none;
+	border:#C79C33 1px solid;
+	cursor:pointer;
+	border-radius: 5px;
+	margin-top:2%;
+	
+	-moz-transition:all 0.2s ease-in 0.2s;
+transition:all 0.2s ease-in 0.2s;
+-webkit-transition:all 0.2s ease-in 0.2s;
+-ms-transition:all 0.2s ease-in 0.2s;
+-o-transition:all 0.2s ease-in 0.2s;
+}
+
+
+
+.fixed-div    button:hover{
+	color:#013E8B;	
+	background:#fff;
+}
+
+@media all and (max-width:1090px){
+	
+.fixed-div  .fixed-div-container-header .header-text h2, .fixed-div  .yoga-for-health-header  h2 {
+	font-size:30px;
+}
+
+.fixed-div     p{
+	font-size:13px;
+}
+} 
+
+@media all and (max-width:820px){
+	
+	.fixed-div  .fixed-div-container-header .header-text h2,.fixed-div  .yoga-for-health-header  h2 {
+		font-size:20px;
+	}
+	
+	.fixed-div     p{
+		font-size:12px;
+	}
+	
+.fixed-div   .fxd_btn{
+	font-size:15px;
+	padding: 10px 20px 10px 20px;
+}
+	}
+	
+@media all and (max-width:620px){
+
+	.fixed-div   .learn_about_us_div{
+		width:90%;
+		height:100%;
+		margin:auto;
+		display:flex;
+		flex-direction:column;
+		text-align: center;
+	}	
+
+	.fixed-div  .learnaboutus_div_content{
+		width:100%;
+		display:inline-block;
+		vertical-align:top;
+		text-align: left;
+		margin-bottom:40px;
+	}
+	
+.fixed-div  #about{
+	width:100%;
+	height:100%;
+}
+
+.fixed-div   .fxd_btn{
+	font-size:12px;
+	padding: 8px 15px 8px 15px;
+}
+	
+}  
+/*******************************/
+/*******fixed-div CSS (yoga-for-health) *********/
+/*******************************/
+.yoga-for-health-body_contact_div{
+	width:60%;
+	min-height:300px;
+	display:inline-block;
+	vertical-align:top;
+	color:#6C1110;
+	margin:20px 10px 0px 0px;
+	-moz-transition:all 0.2s ease-in 0.2s;
+transition:all 0.2s ease-in 0.2s;
+-webkit-transition:all 0.2s ease-in 0.2s;
+-ms-transition:all 0.2s ease-in 0.2s;
+-o-transition:all 0.2s ease-in 0.2s;
+
+}
+.yoga-for-health-body_contact_div label{
+	float:left;
+}
+.yoga-for-health-body_contact_div .msgtxt, .yoga-for-health-body_contact_div .msgtxtarea{
+	width:100%;
+	height:50px;
+	border:none;
+	border-radius:5px;
+	outline:none;
+	font-size:18px;
+	padding-left:20px;
+	float: left;
+	background:rgba(1, 56, 146, .1);
+	color:#013E8B;
+	margin:10px 0px;
+}
+.yoga-for-health-body_contact_div .msgtxtarea{
+	height:250px;
+}
+@media all and (max-width:999px){
+	.yoga-for-health-body_contact_div{
+		width:80%;
+	}
+	
+}
+
+@media all and (max-width:620px){
+	.yoga-for-health-body_contact_div{
+		width:90%;
+	}
+	
+}
+/********yoga_for_health_body***********************/
+.yoga-for-health-body{
+	width:30%;
+	min-height:300px;
+	display:inline-block;
+	vertical-align:top;
+	color:#6C1110;
+	margin:20px 10px 0px 0px;
+	border:#013E8B 1px solid;
+	padding:5px;
+}
+
+.style_height{
+	height:350px;
+}
+.header_title_div{
+	width:100%;
+	text-align: center;
+}
+
+
+.yoga-for-health-header{
+	width:50%;
+	margin:auto;
+	text-align: center;
+}
+
+ .yoga-for-health-header hr {
+	width:7%;
+	height:3px;
+	display:inline-block;
+	vertical-align:top;
+	border:none;
+	margin-top:15px;
+	background-color: #EAC870;
+}
+
+
+
+ .yoga-for-health-header p{
+	margin:auto;
+	color:#013E8B;
+	
+	display:inline-block;
+	vertical-align:top;
+}
+
+
+ .yoga-for-health-header h2 {
+	font-size:40px;
+	margin:auto;
+	padding-top:1%;
+	font-weight:bolder;
+	color: #C9810C;	
+}
+
+
+
+.yoga-for-health-body-middle{
+	background:#013E8B;	
+}
+.yoga-for-health-body h2{
+	margin:10px 0px;
+	color:#013E8B;
+}
+ .fixed-div-container  .yoga-for-health-body .curve{
+	width:110px;
+	height:110px;
+	border-radius:50%;
+	margin:auto;
+	margin-top:10%;
+	border:none;
+	background:#EAC870;
+}
+
+.fixed-div-container  .yoga-for-health-body .curve img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+	box-sizing:border-box;
+	border-radius:100%;
+}
+
+@media all and (max-width:999px){
+	
+.yoga-for-health-header{
+	width:80%;
+}
+
+}
+@media all and (max-width:800px){
+	
+.yoga-for-health-body{
+	width:45%;
+	min-height:300px;
+}
+
+}
+
+@media all and (max-width:500px){
+	
+	.yoga-for-health-body{
+		width:90%;
+		min-height:300px;
+	}
+	
+	}
+/*******************************/
+/*******fixed-div CSS (yoga-schedule) *********/
+/*******************************/
+
+
+.fixed-schedule-btn{
+	text-align:center;
+	margin:10px 0px;
+	display:flex;
+	flex-direction:row;
+}
+.fixed-schedule-btn_div_in{
+	flex:1;
+
+}
+.fixed-schedule-btn .fxd_scg_btn{
+	font-size:15px;
+	width:45%;
+	height:40px;
+	color:#C9810C;	
+	background:#003593;
+	border:none;
+	margin:0px 5px;
+	border-color:#C9810C;
+	cursor:pointer;
+	display:inline-block;
+	vertical-align:top;
+	border-radius:5px;
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+}
+
+.fixed-schedule-btn .fxd_scg_btn:hover{
+	
+	border: #013E8B 1px solid;
+}
+.fixed-schedule-btn .other_btn{
+	background:#ffffff;
+	border: #013E8B 1px solid;
+	color:#C9810C;	 
+	display:inline-block;
+	vertical-align:top;
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+
+}
+
+
+.fixed-schedule-btn .other_btn:hover{
+	background:#C9810C;
+	color:#013E8B;	
+}
+
+@media all and (max-width:607px){
+	
+.fixed-schedule-btn{
+	flex-direction:column;
+}
+
+.fixed-schedule-btn .fxd_scg_btn{
+	margin-top:15px;
+}
+}
+
+
+.fixed-div-container-content-image-div_index{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+}
+
+.fixed-div-container-content-image-div_index img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+	box-sizing:border-box;
+}
+
+.fixed-div-container-content-image-div1{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_1.jpg) repeat;
+	background-size:contain;
+}
+
+
+.fixed-div-container-content-image-div2{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_2.jpg) repeat ;
+	background-size:contain;
+
+}
+
+
+.fixed-div-container-content-image-div3{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_3.jpg) repeat ;
+	background-size:contain;
+
+}
+
+
+.fixed-div-container-content-image-div4{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_4.jpg) repeat ;
+	background-size:contain;
+
+}
+
+
+.fixed-div-container-content-image-div5{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_5.jpg) repeat ;
+	background-size:contain;
+
+}
+
+
+.fixed-div-container-content-image-div6{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_6.jpg) repeat ;
+	background-size:contain;
+
+}
+.fixed-div-container-content-image-div7{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_7.jpg) repeat ;
+	background-size:contain;
+
+}
+.fixed-div-container-content-image-div8{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_8.jpg) repeat ;
+	background-size:contain;
+
+}
+.fixed-div-container-content-image-div9{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_9.jpg) repeat ;
+	background-size:contain;
+
+}
+.fixed-div-container-content-image-div10{
+	width:100%;
+	height:70%;
+	margin-top:auto;
+	background:url(../image/gallery_10.jpg) repeat ;
+	background-size:contain;
+
+}
+
+.fixed-div-circle{
+	width:80%;
+	height:13%;
+	border-radius:50px;
+	margin:auto;
+	margin-top:-5%;
+	display:flex;
+	flex-direction:row;
+	background:rgba(1, 56, 146, .4);
+	position:relative;
+}
+.fixed-div-circle-image{
+	width:20px;
+	height:100%;
+	border-radius:30%;
+	flex:1;
+	background:#C9810C;	
+	}
+
+	.fixed-div-circle-image img{
+		height:100%;
+		width:100%;
+		object-fit:cover;
+		border-radius:30%;
+	}
+
+	
+	.fixed-div-circle p{
+		font-size:18px;
+		line-height:50px;
+		height:20%;
+		color:#fff;
+		flex:3;
+		font-weight:bolder;
+	}
+
+	.fixed-div-circle p:hover{
+		color:red;
+	}
+
+	.fixed-div-circle-plus{
+		width:20px;
+		height:100%;
+		border-radius:30%;
+		flex:1;		
+		color:#fff;
+		background:#003593;
+	}
+	 
+	.fixed-div-circle-plus span{
+		font-size:40px;
+		line-height:45px;
+		color:#C9810C;
+		cursor:pointer;
+	}
+
+	.fixed-div-circle-plus span:hover{
+		opacity:.5;
+	}
+
+	.fixed-div-text{
+		width:80%;
+		height:18%;
+		color:#C9810C;
+		margin:auto;
+		text-align: left;
+	}
+
+
+	.fixed-div-text p{
+	font-size:20px;
+	font-weight:bolder;
+	cursor:pointer;
+}
+
+.text-div{
+	width:40%;
+	font-size:13px;
+	float:left;
+	display:flex;
+	flex-direction:row;
+	height:24px;
+	margin-right:10px;
+	cursor:pointer;
+}
+
+@media all and (max-width:990px){
+	.fixed-div-circle p{
+		font-size:15px;	
+	}
+	.fixed-div-text p{
+		font-size:15px;
+		
+	}
+	
+	.text-div{
+		font-size:10px;
+	}
+	
+}
+
+
+/*******************************/
+/*******fixed-div CSS (yoga-awesome-discount) *********/
+/*******************************/
+.fixed-yoga-awesome-discount{
+	min-height:300px;
+	width: 100%;
+    margin: 45px 0;
+    padding: 90px 0;
+    background: linear-gradient(#EAC870, rgba(1, 56, 146, .4)), url(../image/fxd_bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;	
+}
+
+.fixed-yoga-awesome-discount-container-inner{
+	width:100%;
+	height: 100%;
+	text-align: center;
+}
+
+
+
+.fixed-yoga-awesome-discount-container-inner p{
+	width:60%;
+	margin:auto;
+	text-align:center;
+	color:#fff;
+	line-height:25px;
+}
+
+
+.fixed-yoga-awesome-discount-container-inner h3{
+	width:50%;
+	margin:auto;
+	text-align:center;
+	color:#0092E7;
+	font-size:47px;
+}
+
+
+
+.fixed-yoga-awesome-discount-container-inner h3 span{
+	color: #F32B56;
+	font-size:60px;
+}
+@media all and (max-width:820px){
+	
+
+.fixed-yoga-awesome-discount-container-inner h3{
+	width:80%;
+	
+	text-align:center;
+	color:#0092E7;
+	font-size:30px;
+}
+
+
+
+.fixed-yoga-awesome-discount-container-inner h3 span{
+	color: #F32B56;
+	font-size:40px;
+}
+
+
+.fixed-yoga-awesome-discount-container-inner p{
+	width:80%;
+}
+
+}
+
+
+
+
+
+/*******************************/
+/*******fixed-div CSS (yoga-pricing-plan) *********/
+/*******************************/
+
+
+.yoga-pricing-plan-container-content-top{
+	width:100%;
+	background:#EAC870;
+	height:180px;
+	display:flex;
+	flex-direction:column;
+}
+
+
+
+.yoga-pricing-plan-container-content-top h2{
+	font-size:28px;
+}
+
+
+.yoga-pricing-plan-container-content-top span{
+
+	width:16%;
+	flex:1;
+	font-size:45px;
+	
+}
+
+
+.yoga-pricing-plan-container-content-top .permonth{
+	font-size:12px;
+	color:#6C1110;
+	flex:1;
+}
+
+
+.yoga-pricing-plan-container-content-top p{
+	margin:auto;
+}
+
+
+
+
+.yoga-pricing-plan-container-content-top h4{
+	margin-left:58%;
+	width:15%;
+	margin-top:-20%;
+}
+
+
+.yoga-pricing-plan-bottom-container-div{
+	width:100%;
+	min-height:257px;
+}
+
+
+.yoga-pricing-plan-bottom-container-div li{
+	list-style:none;
+	border-top: 1px solid rgba(0, 0, 0, .07);
+	padding-top:3%;
+	font-size:20px;
+	padding-bottom:3%;
+}
+
+.yoga-pricing-plan-btn .price_btn{
+	padding: 10px 20px 10px 20px;
+	background:#0092E7;
+	color:#fff;
+	font-size:18px;
+	cursor:pointer;
+	margin:30px 0px;
+	border:1px solid #C9810C;
+	border-radius:5px;
+	
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+}
+
+
+
+.yoga-pricing-plan-btn .price_btn:hover{
+	background:#fff;
+	color:#013E8B;
+}
+
+
+.yoga-pricing-plan-middle-content{
+	background:#013E8B;
+	height:180px;
+}
+
+.middle-content-color,.yoga-pricing-plan-middle-content h2 {
+	color:#C9810C;
+	
+}
+
+.yoga-pricing-plan-middle-content-btn .price_btn{
+	background:#C9810C;
+	color:#013E8B;
+}
+
+.yoga-pricing-plan-middle-content-btn .price_btn:hover{
+	background:#013E8B;
+	color:#fff;
+}
+
+ .yoga-pricing-plan-middle-content .middlebtn{
+	font-size:14px;
+	min-width:20%;
+	height:50px;
+	color:#013E8B;
+	background:#EAC870;
+	border:none;
+	border:1px solid #6C1110;
+	cursor:pointer;
+	float:right;
+	border-radius:0px 0px 0px 10px;
+}
+
+
+@media all and (max-width:820px){
+
+
+	.yoga-pricing-plan-container-content-top{
+		height:130px;
+	}
+	
+	.yoga-pricing-plan-container-content-top h2, .yoga-pricing-plan-container-content-top p span{
+		font-size: 25px;
+	}p{
+		font-size: 20px;
+	}
+.yoga-pricing-plan-btn .price_btn{
+	font-size:15px;
+}
+
+.yoga-pricing-plan-bottom-container-div li{
+	font-size:15px;
+	}
+
+	}
+	
+@media all and (max-width:620px){
+	.yoga-pricing-plan-container-content-top h2, .yoga-pricing-plan-container-content-top p span{
+		font-size: 20px;
+	} p{
+		font-size: 15px;
+	}
+	
+.yoga-pricing-plan-btn .price_btn{
+	font-size:12px;
+	padding: 8px 15px 8px 15px;
+}
+	
+}  
+
+
+/*******************************/
+/*******fixed-div CSS (yoga-our-client-say!) *********/
+/*******************************/
+.fixed-yoga-our-client-say{
+	height:500px;
+	
+}
+
+.yoga-our-client-say{
+	height:280px;
+	margin-top:8%;
+}
+
+
+.yoga-our-client-say p{
+	margin-top:8%;
+	line-height:25px;
+}
+.yoga-our-client-curve{
+	width:115px;
+	height:112px;
+	border-radius:100%;
+	border:#013E8B 1px solid;
+	margin:auto;
+	margin-top:-15%;
+	background:#fff;
+}
+
+.yoga-our-client-curve img{
+	width:80%;
+	height:90px;
+	border-radius:100%;
+	margin:10px auto;
+}
+
+@media all and (max-width:820px){
+	.yoga-our-client-say{
+		margin-top:12%;
+	}
+}
+
+@media all and (max-width:620px){
+	.yoga-our-client-say{
+		margin-top:20%;
+	}
+}
+/*******************************/
+/*******fixed-div CSS (yoga-Expert-yoga-trainer) *********/
+/*******************************/
+.yoga-expert-yoga-trainer{
+	width:22%;
+	min-height:300px;
+}
+.yoga-expert-yoga-trainer img{
+	width:90%;
+	height:300px;
+	margin-top:10px;
+	object-fit: cover;
+}
+.txt_div{
+	margin:10px 0px;
+}
+@media all and (max-width:999px){
+	
+	.yoga-expert-yoga-trainer{
+		width:40%;
+	}
+	
+	}
+	
+	@media all and (max-width:500px){
+		
+		.yoga-expert-yoga-trainer{
+			width:90%;
+			min-height:300px;
+		}
+		
+		}               
+/*******************************/
+/*******fixed-div CSS (yoga-Latest Yoga Articles) *********/
+/*******************************/
+.article_div{
+	width:30%;
+	text-align: left;
+	min-height:400px;
+}
+.article_div .img_div{
+	width:100%;
+	height:250px;
+}
+.article_div .img_div img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+}
+.articles-text{
+	padding:5px 20px;
+}
+.articles-text span{
+	margin-right:10px;
+}
+.articles-text .readmore_btn{
+	cursor:pointer;
+	color:#6C1110;
+}
+.button-div{
+	width:100%;
+	margin-top:10px;
+	text-align: center;
+	
+}
+
+
+.button-div .nxt_div{
+padding:15px;
+display:inline-block;
+vertical-align:top;
+background:#0092E7;
+	color:#fff;
+	font-size:18px;
+	cursor:pointer;
+	margin:30px 0px;
+	border:1px solid #C9810C;
+	border-radius:5px;
+	margin-right:5px;
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+}
+
+.button-div .nxt_div:hover{
+	color:#013E8B;
+}
+
+
+@media all and (max-width:999px){
+	
+	.article_div{
+		width:40%;
+	}
+	
+	}
+	
+	@media all and (max-width:500px){
+		
+		.article_div{
+			width:90%;
+			min-height:300px;
+		}
+		
+		}         
+/*******************************/
+/*******footer CSS *********/
+/*******************************/
+footer {
+	color:#fff;
+	min-height:400px;
+	width: 100%;
+	padding:40px 30px 0px 40px;
+    background-attachment:fixed;
+    background-size: cover;	
+	background: linear-gradient(rgba(181,137,28, .7), rgba(1,58,157, .7)), url(../image/footer_bg.jpg) repeat  center;
+}
+
+ .footer_img_div{
+	width:100px;
+	height:100px;
+	border-radius:10px;
+	margin: 3% auto;
+}
+ .footer_img_div img{
+	width:100%;
+	border-radius:10px;
+	height:100%;
+	object-fit:contain;
+}
+
+
+ .footer_text{
+	text-align: center;
+	margin-top:1%;
+	line-height:30px;
+}
+footer ul{
+	list-style:none;
+	text-align: center;
+}
+footer ul li{
+	display:inlin-block;
+	vertical-align: top;
+	cursor:pointer;
+	line-height:30px;
+}
+.footer_text p{
+	color:#fff;
+}
+.footer_text .media_icons{
+	margin:10px 0px;
+}
+.footer_text span{
+	padding:10px 15px;
+	margin:30px 0px;
+	cursor:pointer;
+	background:#fff;
+	color:#C9810C;
+	border-radius:5px;
+	font-size:18px;
+}
+.footer_text .copyright{
+	margin-top:10px;
+	color:#fff;
+}
+
+
+
+/***************map css****************/
+/**
+ * @license
+ * Copyright 2019 Google LLC. All Rights Reserved.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+/* Set the size of the div element that contains the map */
+#map {
+	height: 400px;
+	/* The height is 400 pixels */
+	width: 100%;
+	/* The width is the width of the web page */
+  }
+
+
+/* The Modal (background) */
+.modal {
+	display: none; /* Hidden by default */
+	position: fixed; /* Stay in place */
+	z-index: 9000; /* Sit on top */
+	padding: 100px 0px; /* Location of the box */
+	left: 0;
+	top: 0;
+	width: 100%; /* Full width */
+	height: 100%; /* Full height */
+	overflow: auto; /* Enable scroll if needed */
+	background-color: rgb(0,0,0); /* Fallback color */
+	background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+  }
+  
+  /* Modal Content (image) */
+  body .modal-content {
+	margin: auto;
+	display: block;
+	width: 80%;
+	max-width: 700px;
+	border-radius:10px;
+  }
+  
+  /* Caption of Modal Image */
+  #caption {
+	margin: auto;
+	display: block;
+	width: 80%;
+	max-width: 700px;
+	text-align: center;
+	color: #ccc;
+	padding: 10px 0;
+	height: 150px;
+  }
+  
+  /* Add Animation */
+  .modal-content, #caption {  
+	-webkit-animation-name: zoom;
+	-webkit-animation-duration: 0.9s;
+	animation-name: zoom;
+	animation-duration: 0.9s;
+  }
+  
+  @-webkit-keyframes zoom {
+	from {-webkit-transform:scale(0)} 
+	to {-webkit-transform:scale(1)}
+  }
+  
+  @keyframes zoom {
+	from {transform:scale(0)} 
+	to {transform:scale(1)}
+  }
+  
+  /* The Close Button */
+   .close {
+	position: fixed;
+	top: 15px;
+	right: 35px;
+	color: #f1f1f1;
+	font-size: 40px;
+	font-weight: bold;
+	transition: 0.3s;
+  }
+  
+  .close:hover,
+  .close:focus {
+	color: #bbb;
+	text-decoration: none;
+	cursor: pointer;
+  }
+  
+  /* 100% Image Width on Smaller Screens */
+  @media only screen and (max-width: 700px){
+	.modal-content {
+	  width: 100%;
+	}
+  }
+  
+  
+
+ #myImg {
+	border-radius: 5px;
+	cursor: pointer;
+	transition: 0.3s;
+  }
+  
+#myImg:hover {
+	  opacity: 0.7;
+	  -moz-transform:scale(1.3) translate(1px,0px);
+		  -webkit-transform:scale(1.3) translate(1px,0px);
+	  }
+  
+  
+  
+  
+  
